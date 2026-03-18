@@ -175,7 +175,3 @@ my inbox is always open.
 <img src="https://komarev.com/ghpvc/?username=Bhupesh150603&label=Profile%20Views&color=E8734A&style=for-the-badge" />
 
 </div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=1,2,3,4,5&height=100&section=footer&animation=fadeIn"/>
