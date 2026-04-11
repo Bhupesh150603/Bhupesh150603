@@ -10,7 +10,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20Data%20Science-Terna%20Engineering-E8734A?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/CMO-Syntax%20Syndicate-F4A261?style=for-the-badge&logo=rss&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-Ambarnath%2C%20Thane-4CAF50?style=for-the-badge&logo=google-maps&logoColor=white" />
 </p>
 
