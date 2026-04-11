@@ -28,7 +28,6 @@ Still early in the journey, but already deeply in love with the craft.
 I believe **curiosity + consistency** beats raw talent every time.
 
 🎓 **BE in AI & Data Science** @ Terna Engineering College, Nerul, Navi Mumbai  
-📣 **Research & Publicity (CMO)** @ [Syntax Syndicate](https://syntaxsyndicate.co.in/)  
 📍 **Ambarnath, Thane, Maharashtra, India**  
 🤖 Currently building my **personal AI chatbot** — [Ask Bhupesh](https://bhupesh150603.github.io/ask-bhupesh/)  
 🌱 Expanding my stack and getting deeper into **ML & AI systems**
@@ -39,7 +38,6 @@ I believe **curiosity + consistency** beats raw talent every time.
 class Bhupesh:
     degree     = "BE – Artificial Intelligence & Data Science"
     college    = "Terna Engineering College, Navi Mumbai"
-    role       = "Research & Publicity (CMO) @ Syntax Syndicate"
     location   = "Ambarnath, Thane, Maharashtra 🇮🇳"
     focus      = ["Machine Learning", "AI Systems", "Python", "Data"]
     mantra     = "Start before you're ready. Learn while you build."
@@ -168,7 +166,6 @@ my inbox is always open.
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bhupesh_lodhi_/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhupeshlodhi2003@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhupesh150603)
-[![Syntax Syndicate](https://img.shields.io/badge/Syntax%20Syndicate-E8734A?style=for-the-badge&logo=rss&logoColor=white)](https://syntaxsyndicate.co.in/)
 
 <br>
 
