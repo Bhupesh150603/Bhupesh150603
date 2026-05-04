@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=1,2,3,4,5&height=220&section=header&text=Bhupesh%20Mahendra%20Lodhi&fontSize=60&fontAlignY=35&fontColor=fff&desc=Aspiring%20AI%20Engineer%20%7C%20ML%20Enthusiast&descAlignY=60&descSize=20&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=1,2,3,4,5&height=220&section=header&text=Bhupesh%20Mahendra%20Lodhi&fontSize=60&fontAlignY=35&fontColor=fff&desc=Aspiring%20AI%20Engineer%20%7C%20ML%20Enthusiast%20%7C%20Cybersecurity%20Learner&descAlignY=60&descSize=20&animation=fadeIn"/>
 
 </div>
 
@@ -29,7 +29,7 @@ I believe **curiosity + consistency** beats raw talent every time.
 🎓 **BE in AI & Data Science** @ Terna Engineering College, Nerul, Navi Mumbai  
 📍 **Ambarnath, Thane, Maharashtra, India**  
 🤖 Currently building my **personal AI chatbot** — [Ask Bhupesh](https://bhupesh150603.github.io/ask-bhupesh/)  
-🌱 Expanding my stack and getting deeper into **ML & AI systems**
+🌱 Expanding my stack and getting deeper into **ML & AI systems and 🔐 Exploring **Cybersecurity fundamentals** — networking, system security, and ethical hacking basics**
 
 <br clear="right"/>
 
